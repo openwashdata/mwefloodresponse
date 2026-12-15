@@ -10,7 +10,7 @@
   ],
   "license": "cc-by-4.0",
   "keywords": ["open data", "washdata", "floods", "emergency response", "water points", "water quality", "Malawi"],
-  "version": "0.0.2",
+  "version": "0.0.1",
   "communities": [
     {
       "identifier": "openwashdata"
