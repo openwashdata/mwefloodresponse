@@ -1,6 +1,6 @@
 # Changelog
 
-## mwefloodresponse 0.0.2
+## mwefloodresponse (development version)
 
 - Metadata-only release: CITATION.cff and inst/CITATION carry the Zenodo
   concept DOI and declare the work as a dataset; DESCRIPTION gains
