@@ -1,0 +1,30 @@
+{
+  "title": "Malawi Emergency Flood Response Water Point Survey (2019–2020)",
+  "description": "<p>This dataset contains water point assessment data collected during an emergency flood response in Malawi between 2019 and 2020. The survey was conducted under the BASEflow program to evaluate the status, functionality, and safety of water points affected by flooding events.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/mwefloodresponse/\">https://openwashdata.github.io/mwefloodresponse/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "floods", "emergency response", "water points", "water quality", "Malawi"],
+  "version": "0.0.2",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/mwefloodresponse",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/mwefloodresponse/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
